@@ -1,0 +1,96 @@
+{
+  "products": [
+    {
+      "name": "praveen",
+      "price": "990",
+      "id": "1"
+    },
+    {
+      "name": "apple",
+      "price": "49",
+      "id": "2"
+    },
+    {
+      "name": "Samsung",
+      "price": "2000",
+      "id": "8fe1"
+    },
+    {
+      "name": "Jewellery",
+      "price": "99990",
+      "id": "00f2"
+    }
+  ],
+
+  "items": [
+    {
+      "id": 1,
+      "name": "Laptop",
+      "price": 999,
+      "image": "./imgs/2.jpeg"
+    },
+    {
+      "id": 2,
+      "name": "Phone",
+      "price": 10999,
+      "image": "./imgs/3.jpeg"
+    },
+    {
+      "id": 3,
+      "name": "HeadPhones",
+      "price": 599,
+      "image": "./imgs/4.jpeg"
+    },
+    {
+      "id": 4,
+      "name": "Laptop",
+      "price": 999,
+      "image": "./imgs/2.jpeg"
+    },
+    {
+      "id": 5,
+      "name": "Phone",
+      "price": 10999,
+      "image": "./imgs/3.jpeg"
+    },
+    {
+      "id": 6,
+      "name": "HeadPhones",
+      "price": 599,
+      "image": "./imgs/4.jpeg"
+    }
+  ],
+  "cart": [],
+  "users": [
+    {
+      "id": "60ca",
+      "email": "ppp",
+      "password": "aa"
+    },
+    {
+      "id": "667c",
+      "email": "aa",
+      "password": "aa"
+    },
+    {
+      "id": "8af8",
+      "email": "aa",
+      "password": "aa"
+    },
+    {
+      "id": "bd7f",
+      "email": "praveen@gmail.com",
+      "password": "123"
+    },
+    {
+      "id": "d7c2",
+      "email": "naya@gmail.com",
+      "password": "890"
+    },
+    {
+      "id": "2cc9",
+      "email": "Nayana@gmail.com",
+      "password": "Praveen@123"
+    }
+  ]
+}

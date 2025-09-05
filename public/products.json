@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop",
+    "price": 59999,
+    "image": "imgs/img_avatar.png",
+    "category": "Electronics"
+  },
+  {
+    "id": 2,
+    "name": "Shoes",
+    "price": 2999,
+    "image": "../imgs/img_forest.jpg",
+    "category": "Fashion"
+  },
+  {
+    "id": 3,
+    "name": "Watch",
+    "price": 4999,
+    "image": "../imgs/pineapple.jpg",
+    "category": "Accessories"
+  }
+]
